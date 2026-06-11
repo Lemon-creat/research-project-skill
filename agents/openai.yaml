@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Project"
+  short_description: "Plan, diagnose, and push academic research projects"
+  default_prompt: "Use $research-project to diagnose my current research project stage, identify the bottleneck, and propose the next concrete research actions."
